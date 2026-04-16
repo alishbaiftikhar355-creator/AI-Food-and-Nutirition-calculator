@@ -127,6 +127,6 @@ streamlit run app.py
 - Export reports (CSV/PDF)
 
 ## Author
-**Muhammad Hamza Nawaz**  
-Email: **iamhamzanawaz14@gmail.com**
+**Alishba Iftikhar**  
+Email: **alishaiftikhar355@gmail.com**
 
